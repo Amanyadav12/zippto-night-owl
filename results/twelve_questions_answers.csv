@@ -1,0 +1,13 @@
+Question,Metric,Answer
+Q1,Delivered orders after cleaning (all 16 weeks),"316,981"
+Q2,Net GMV by city since launch (ranked),"#1 Bengaluru: INR 32,123,771.74; #2 Mumbai: INR 29,164,027.49; #3 Gurugram: INR 17,017,372.66; #4 Hyderabad: INR 16,815,852.52"
+Q3,Share of orders since launch that are night (%),"16.89% (29,343 / 173,726)"
+Q4,Average order value (GMV) since launch,Day: INR 575.30; Night: INR 475.08
+Q5,On-time % since launch,Day: 66.58%; Night: 80.31%
+Q6,Contribution margin per order since launch,Day: INR 97.17; Night: INR -21.52
+Q7,City with most negative CM per night order,Hyderabad (INR -52.14/order)
+Q8,Night repeat rate (2+ night orders since launch),"85.72% (7,687 / 8,968)"
+Q9,Refund rate (refunded GMV % of GMV) since launch,Day: 1.81%; Night: 2.72%
+Q10,Duplicate order rows removed,"3,702 (all statuses); 3,685 excl. test; 3,477 delivered"
+Q11,Raw rows stamped in UTC,"102,224 (30.04%)"
+Q12,Night orders per assigned user & % lift,"free_delivery: 0.7467, control: 0.6501, lift: +14.85%"
